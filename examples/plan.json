@@ -1,0 +1,5 @@
+{
+  "rail_3v3": {"min": 3.135, "max": 3.465, "unit": "V"},
+  "idle_current": {"min": 10, "max": 80, "unit": "mA"},
+  "temperature": {"min": 15, "max": 65, "unit": "C"}
+}

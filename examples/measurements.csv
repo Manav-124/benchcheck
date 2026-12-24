@@ -1,0 +1,9 @@
+device,test,value,unit
+SIM-001,rail_3v3,3.29,V
+SIM-001,idle_current,42,mA
+SIM-001,temperature,34,C
+SIM-002,rail_3v3,3.02,V
+SIM-002,idle_current,44,mA
+SIM-002,temperature,37,C
+SIM-003,rail_3v3,3.31,V
+SIM-003,idle_current,40,mA
